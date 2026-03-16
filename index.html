@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uber Eats</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">UBER <span>EATS</span></div>
+  <button class="login">Войти</button>
+</header>
+
+<div class="search">
+  <input type="text" placeholder="Поиск по ресторанам и кухням">
+</div>
+
+<main class="container">
+
+<h2>Рестораны в Москве</h2>
+
+<div class="restaurant">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<h3>Макдоналдс — Газетный</h3>
+<p class="type">₽₽ • Бургеры</p>
+<p class="time">25 - 35 мин</p>
+</div>
+
+<div class="restaurant">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+<h3>DimSum & Co — ЦДМ</h3>
+<p class="type">₽ • Японская • Китайская • Азиатская</p>
+<p class="time">40 - 50 мин</p>
+</div>
+
+<div class="restaurant">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+<h3>ДвижОК — Манежная</h3>
+<p class="type">₽ • Американская • Европейская</p>
+<p class="time">35 - 45 мин</p>
+</div>
+
+<div class="restaurant">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+<h3>НЯ — NHA</h3>
+<p class="type">₽₽ • Вьетнамская</p>
+<p class="time">30 - 40 мин</p>
+</div>
+
+</main>
+
+<footer class="footer">
+
+<div class="footer-logo">
+UBER <span>EATS</span>
+</div>
+
+<hr>
+
+<div class="footer-links">
+<p>#UberEats</p>
+<p>Об UberEats</p>
+<p>Станьте партнёром по доставке</p>
+<p>Станьте партнёром-рестораном</p>
+<p>Все города</p>
+<p>Помощь</p>
+<p>FAQs</p>
+</div>
+
+<hr>
+
+<p class="copyright">
+© 2017 Uber Technologies Inc.
+</p>
+
+</footer>
+
+<button id="topBtn">↑</button>
+
+<script>
+const btn = document.getElementById("topBtn");
+
+window.onscroll = () => {
+  if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+    btn.style.display = "block";
+  } else {
+    btn.style.display = "none";
+  }
+};
+
+btn.onclick = () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+};
+</script>
+
+</body>
+</html>
